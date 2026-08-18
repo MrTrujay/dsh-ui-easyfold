@@ -1,0 +1,17 @@
+/* Easy-fold global presentation rules. The selectors below target the
+   dsh Web chat DOM contract (`data-conversation-scroll`, `data-variant`,
+   `data-open`, `data-disclosure-row`), not this package's own markup, so they
+   stay under :global — see README Known Limitations for the coupling points. */
+
+/* Sticky Think fold row: while an expanded Think disclosure is on screen its
+   fold row pins to the scrollport top, and the pin releases by itself once
+   the whole Think content has scrolled out (the sticky containing block ends).
+   Scoped to `[data-open]` so only expanded disclosures pin; the background
+   keeps scrolled content from bleeding through the pinned bar. */
+:global([data-conversation-scroll] [data-variant='think'] [data-open] [data-disclosure-row]) {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--dsw-alias-bg-base);
+  box-shadow: 0 1px 0 0 var(--dsw-alias-border-l1);
+}

@@ -1,0 +1,70 @@
+{
+  "name": "@trujaycc/dsh-ui-easyfold",
+  "description": "Easy-fold plugin for the dsh Web GUI: sticky Think fold row and fold scroll compensation for long expanded content",
+  "version": "0.1.0",
+  "author": {
+    "name": "trujaycc",
+    "url": "https://github.com/MrTrujay"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrTrujay/dsh-ui-easyfold"
+  },
+  "homepage": "https://github.com/MrTrujay/dsh-ui-easyfold#readme",
+  "bugs": {
+    "url": "https://github.com/MrTrujay/dsh-ui-easyfold/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "easyfold"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "watch": "tsdown --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "~18.3.1",
+    "jsdom": "29.1.1",
+    "lightningcss": "^1.32.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.3.1",
+    "tsdown": "^0.22.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "screenshots/*"
+  ]
+}

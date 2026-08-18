@@ -1,0 +1,8 @@
+# @trujaycc/dsh-ui-easyfold bundle patch: composes the easy-fold Web plugin row.
+# Install into a profile with:
+#   dsh plugin --profile <name> add @trujaycc/dsh-ui-easyfold
+# The row mounts the plugin's node half; its browser half is advertised and
+# served through the package's dsh.client manifest.
+
+- id: ui-easyfold
+  name: '@trujaycc/dsh-ui-easyfold'
