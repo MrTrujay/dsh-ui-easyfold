@@ -10,6 +10,8 @@ Some disclosure components have a reading ergonomics problem: when the folded co
 
 ![Problem illustration: after expanding long content, the fold button scrolls out of the screen](screenshots/pic1.png)
 
+![Plugin effect: after expanding, the fold row sticks to the top and is always ready to collapse](screenshots/pic1.png)
+
 ## What the plugin does
 
 Both behaviors run entirely in the browser:
@@ -19,25 +21,25 @@ Both behaviors run entirely in the browser:
 
 ## Affected UI components
 
-| Component | Status |
-| --- | --- |
-| Think (reasoning fold row) | Implemented |
-| Other long-content fold components | Planned |
+| Component                          | Status      |
+| ---------------------------------- | ----------- |
+| Think (reasoning fold row)         | Implemented |
+| Other long-content fold components | Planned     |
 
 ## Install
 
-Requires a dsh deployment with the Web surface. Install into the profile you use for `dsh web`:
+Requires a dsh deployment with the Web surface. Install into the profile you use for `pnpm dsh web`:
 
 ```sh
-dsh plugin --profile web add @trujaycc/dsh-ui-easyfold
+pnpm dsh plugin --profile web add @trujaycc/dsh-ui-easyfold
 ```
 
-`dsh plugin add` installs the package into the profile and registers its bundle patch layer automatically (the profile manifest's `dsh.profile.bundles` gains the entry). Restart `dsh web` to compose the new row, then open the Web page.
+`pnpm dsh plugin add` installs the package into the profile and registers its bundle patch layer automatically (the profile manifest's `dsh.profile.bundles` gains the entry). Restart `pnpm dsh web` to compose the new row, then open the Web page.
 
 To uninstall:
 
 ```sh
-dsh plugin --profile web remove @trujaycc/dsh-ui-easyfold
+pnpm dsh plugin --profile web remove @trujaycc/dsh-ui-easyfold
 ```
 
 ## Develop
@@ -53,7 +55,7 @@ The client bundle resolves `react` from the dsh Web loader's platform module tab
 
 ```sh
 pnpm pack
-dsh plugin --profile web add ./trujaycc-dsh-ui-easyfold-0.1.0.tgz
+pnpm dsh plugin --profile web add ./trujaycc-dsh-ui-easyfold-0.1.0.tgz
 ```
 
 ## Model Experience

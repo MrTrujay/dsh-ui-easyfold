@@ -10,6 +10,8 @@ dsh Web GUI 的"轻松折叠"插件：两个纯浏览器侧行为，让长内容
 
 ![问题示意：展开长内容后，折叠按钮随滚动移出屏幕](screenshots/pic1.png)
 
+![插件效果：展开长内容后，折叠吸顶随时可收起](screenshots/pic1.png)
+
 ## 插件处理
 
 本插件从两个行为层面解决上述问题，全部在浏览器侧完成：
@@ -19,23 +21,23 @@ dsh Web GUI 的"轻松折叠"插件：两个纯浏览器侧行为，让长内容
 
 ## 受影响的 UI 部件
 
-| 部件 | 状态 |
-| --- | --- |
+| 部件                    | 状态   |
+| ----------------------- | ------ |
 | Think（思考过程折叠行） | 已实现 |
-| 其他长内容折叠部件 | 待实现 |
+| 其他长内容折叠部件      | 待实现 |
 
 ## 安装
 
 ```sh
-dsh plugin --profile web add @trujaycc/dsh-ui-easyfold
+pnpm dsh plugin --profile web add @trujaycc/dsh-ui-easyfold
 ```
 
-重启 `dsh web`
+重启 `pnpm dsh web`
 
 卸载：
 
 ```sh
-dsh plugin --profile web remove @trujaycc/dsh-ui-easyfold
+pnpm dsh plugin --profile web remove @trujaycc/dsh-ui-easyfold
 ```
 
 ## 开发
@@ -51,7 +53,7 @@ pnpm run build    # 产出 lib/index.js 与 lib/client.js（ModuleLoader 握手�
 
 ```sh
 pnpm pack
-dsh plugin --profile web add ./trujaycc-dsh-ui-easyfold-0.1.0.tgz
+pnpm dsh plugin --profile web add ./trujaycc-dsh-ui-easyfold-0.1.0.tgz
 ```
 
 ## Model Experience

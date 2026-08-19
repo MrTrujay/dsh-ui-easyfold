@@ -80,8 +80,8 @@ export default defineConfig([
     outputOptions: {
       entryFileNames: 'client.js',
     },
-    banner: `window.__ModuleLoader__.load({ id: ${JSON.stringify(ID)}, factory: (require) => {`,
+    banner: `window.__ModuleLoader__.load({ id: ${JSON.stringify(ID)}, factory: (require) => {`
+      + ' var module = { exports: {} }; var exports = module.exports;',
     footer: 'return module.exports; } });',
-    intro: 'var module = { exports: {} }; var exports = module.exports;',
   },
 ])
